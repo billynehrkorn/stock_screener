@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Stock Screener{% endblock %}</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        :root {
+            --bg: #0b0f14;
+            --card: #121821;
+            --text: #e6edf3;
+            --muted: #94a3b8;
+            --accent: #4da3d9;
+            --border: #30363d;
+            --success: #28a745;
+            --danger: #dc3545;
+            --warning: #ffc107;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        .navbar {
+            background-color: var(--card);
+            border-bottom: 1px solid var(--border);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .nav-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        .search-container {
+            position: relative;
+            min-width: 300px;
+        }
+
+        .search-input {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            background-color: var(--bg);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            color: var(--text);
+            font-size: 1rem;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+
+        .search-input:focus {
+            border-color: var(--accent);
+        }
+
+        .search-dropdown {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            right: 0;
+            background-color: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            margin-top: 4px;
+            max-height: 300px;
+            overflow-y: auto;
+            z-index: 1000;
+            display: none;
+        }
+
+        .search-dropdown.show {
+            display: block;
+        }
+
+        .search-item {
+            padding: 0.75rem 1rem;
+            cursor: pointer;
+            border-bottom: 1px solid var(--border);
+            transition: background-color 0.2s;
+        }
+
+        .search-item:hover,
+        .search-item.highlighted {
+            background-color: var(--bg);
+        }
+
+        .search-item:last-child {
+            border-bottom: none;
+        }
+
+        .ticker {
+            font-weight: 600;
+            color: var(--accent);
+        }
+
+        .company-name {
+            color: var(--muted);
+            font-size: 0.9rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem 1rem;
+        }
+
+        .card {
+            background-color: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .stat-card {
+            background-color: var(--bg);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 1rem;
+        }
+
+        .stat-label {
+            color: var(--muted);
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-value {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--text);
+        }
+
+        .range-bar {
+            width: 100%;
+            height: 8px;
+            background-color: var(--border);
+            border-radius: 4px;
+            position: relative;
+            margin-top: 0.5rem;
+        }
+
+        .range-indicator {
+            position: absolute;
+            top: 0;
+            height: 100%;
+            width: 4px;
+            background-color: var(--accent);
+            border-radius: 2px;
+            transform: translateX(-50%);
+        }
+
+        .chart-container {
+            position: relative;
+            height: 400px;
+            margin: 1rem 0;
+        }
+
+        .timeframe {
+            display: flex;
+            gap: 0.5rem;
+            margin-bottom: 1rem;
+            justify-content: center;
+        }
+
+        .timeframe[role="tablist"] {
+            border-radius: 8px;
+            background-color: var(--bg);
+            padding: 0.25rem;
+            border: 1px solid var(--border);
+        }
+
+        .timeframe button[role="tab"] {
+            background: none;
+            border: 1px solid transparent;
+            color: var(--muted);
+            padding: 0.5rem 1rem;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: all 0.2s;
+            min-width: 3rem;
+        }
+
+        .timeframe button[role="tab"]:hover {
+            color: var(--text);
+            background-color: var(--card);
+        }
+
+        .timeframe button[role="tab"][aria-selected="true"] {
+            background-color: var(--accent);
+            color: white;
+            border-color: var(--accent);
+        }
+
+        .timeframe button[role="tab"]:focus {
+            outline: 2px solid var(--accent);
+            outline-offset: 2px;
+        }
+
+        /* Added financials section styles */
+        .fin-section {
+            margin-top: 2rem;
+        }
+
+        .year-tabs {
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .year-tabs button {
+            padding: 0.35rem 0.7rem;
+            border: 1px solid var(--border);
+            background: transparent;
+            color: var(--text);
+            border-radius: 0.6rem;
+            cursor: pointer;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: all 0.2s;
+        }
+
+        .year-tabs button:hover {
+            background-color: var(--bg);
+            border-color: var(--accent);
+        }
+
+        .year-tabs button[aria-selected="true"] {
+            background: var(--accent);
+            border-color: var(--accent);
+            color: #0b0f14;
+        }
+
+        .year-tabs button:focus {
+            outline: 2px solid var(--accent);
+            outline-offset: 2px;
+        }
+
+        .stmt-card {
+            background: var(--card);
+            border-radius: 0.8rem;
+            padding: 1rem;
+            margin-top: 1rem;
+            overflow: auto;
+            border: 1px solid var(--border);
+        }
+
+        .stmt-card h3 {
+            margin-bottom: 1rem;
+            color: var(--accent);
+            font-size: 1.1rem;
+        }
+
+        .stmt-loading {
+            text-align: center;
+            padding: 2rem;
+            color: var(--muted);
+        }
+
+        .stmt-error {
+            text-align: center;
+            padding: 1rem;
+            color: var(--danger);
+            background-color: rgba(220, 53, 69, 0.1);
+            border-radius: 0.5rem;
+            margin: 1rem 0;
+        }
+
+        .download-links {
+            margin-top: 1rem;
+            padding-top: 1rem;
+            border-top: 1px solid var(--border);
+            text-align: center;
+        }
+
+        .download-links a {
+            color: var(--accent);
+            text-decoration: none;
+            margin: 0 0.5rem;
+            font-size: 0.9rem;
+        }
+
+        .download-links a:hover {
+            text-decoration: underline;
+        }
+
+        .error-banner {
+            background-color: var(--danger);
+            color: white;
+            padding: 1rem;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+            display: none;
+        }
+
+        .error-banner.show {
+            display: block;
+        }
+
+        .stmt-card table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        /* Updated all financial statement text to use accent color and added alternating row backgrounds */
+        .stmt-card th,
+        .stmt-card td {
+            padding: 0.5rem;
+            text-align: left;
+            border-bottom: 1px solid var(--border);
+            color: white !important;
+        }
+
+        .stmt-card th {
+            font-weight: 600;
+            background-color: #0b0f14;
+        }
+
+        .stmt-card tr:nth-child(odd) {
+
+        }
+
+        .stmt-card tr:nth-child(even) {
+            background-color: #121821 !important;
+        }
+
+        .stmt-card table tr:first-child td,
+        .stmt-card table tr:first-child th,
+        .stmt-card table tr:nth-child(2) td,
+        .stmt-card table tr:nth-child(2) th {
+            color: var(--accent) !important;
+            font-weight: 600;
+        }
+
+        /* Updated CSS overrides to use accent color instead of white */
+        .stmt-card td[colspan],
+        .stmt-card th[colspan],
+        .stmt-card td[style*="color: #000000"],
+        .stmt-card th[style*="color: #000000"],
+        .stmt-card td[style*="color:#000000"],
+        .stmt-card th[style*="color:#000000"],
+        .stmt-card td[style*="color: rgb(0, 0, 0)"],
+        .stmt-card th[style*="color: rgb(0, 0, 0)"] {
+            color: var(--accent) !important;
+            font-weight: 600 !important;
+        }
+
+        .stmt-card table tr:first-child td[colspan],
+        .stmt-card table tr:first-child th[colspan],
+        .stmt-card table tr:nth-child(2) td[colspan],
+        .stmt-card table tr:nth-child(2) th[colspan],
+        .stmt-card table tr:nth-child(3) td[colspan],
+        .stmt-card table tr:nth-child(3) th[colspan] {
+            color: var(--accent) !important;
+            font-weight: 700 !important;
+        }
+
+        /* Added compact Yahoo-style key statistics grid styling */
+        .key-stats {
+            margin-top: 1.25rem;
+        }
+
+        .key-stats h2 {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .refresh-btn {
+            background: none;
+            border: 1px solid var(--border);
+            color: var(--muted);
+            padding: 0.25rem 0.5rem;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 0.8rem;
+            transition: all 0.2s;
+        }
+
+        .refresh-btn:hover {
+            color: var(--text);
+            border-color: var(--accent);
+        }
+
+        .stats-grid-new {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            overflow: hidden;
+            background: var(--card);
+        }
+
+        .stat {
+            display: grid;
+            grid-template-columns: 1fr auto;
+            align-items: center;
+            padding: 0.75rem;
+            border-right: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+            min-height: 3rem;
+        }
+
+        .stat:nth-child(odd) {
+            border-right: 1px solid var(--border);
+        }
+
+        .stat:nth-child(even) {
+            border-right: 1px solid var(--border);
+        }
+
+        .stat:nth-last-child(-n+2) {
+            border-bottom: none;
+        }
+
+        .stat .label {
+            color: var(--text);
+            font-size: 0.9rem;
+            font-weight: bold;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            padding-right: 1rem;
+        }
+
+        .stat .value {
+            color: var(--accent);
+            font-weight: 500;
+            font-size: 0.9rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        @media (min-width: 768px) {
+            .stats-grid-new {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+            }
+        }
+
+        @media (min-width: 1200px) {
+            .stats-grid-new {
+                grid-template-columns: repeat(4, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-container {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .search-container {
+                min-width: auto;
+            }
+
+            .stats-grid {
+                grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            }
+
+            .chart-container {
+                height: 300px;
+            }
+
+            .year-tabs {
+                gap: 0.25rem;
+            }
+
+            .year-tabs button {
+                padding: 0.25rem 0.5rem;
+                font-size: 0.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="/" class="nav-title">Stock Screener</a>
+            <div class="search-container">
+                <input type="text" class="search-input" placeholder="Search stocks..." id="searchInput">
+                <div class="search-dropdown" id="searchDropdown"></div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        {% block content %}{% endblock %}
+    </main>
+
+    <script>
+        // Search functionality
+        let searchTimeout;
+        let currentHighlight = -1;
+        let searchResults = [];
+
+        const searchInput = document.getElementById('searchInput');
+        const searchDropdown = document.getElementById('searchDropdown');
+
+        searchInput.addEventListener('input', function() {
+            clearTimeout(searchTimeout);
+            const query = this.value.trim();
+
+            if (query.length < 1) {
+                hideDropdown();
+                return;
+            }
+
+            searchTimeout = setTimeout(() => {
+                fetch(`/search?q=${encodeURIComponent(query)}`)
+                    .then(response => response.json())
+                    .then(data => {
+                        searchResults = data;
+                        showSearchResults(data);
+                    })
+                    .catch(error => {
+                        console.error('Search error:', error);
+                        hideDropdown();
+                    });
+            }, 250);
+        });
+
+        searchInput.addEventListener('keydown', function(e) {
+            if (e.key === 'ArrowDown') {
+                e.preventDefault();
+                currentHighlight = Math.min(currentHighlight + 1, searchResults.length - 1);
+                updateHighlight();
+            } else if (e.key === 'ArrowUp') {
+                e.preventDefault();
+                currentHighlight = Math.max(currentHighlight - 1, -1);
+                updateHighlight();
+            } else if (e.key === 'Enter') {
+                e.preventDefault();
+                if (currentHighlight >= 0 && searchResults[currentHighlight]) {
+                    navigateToTicker(searchResults[currentHighlight].ticker);
+                } else if (searchResults.length > 0) {
+                    navigateToTicker(searchResults[0].ticker);
+                }
+            } else if (e.key === 'Escape') {
+                hideDropdown();
+            }
+        });
+
+        function showSearchResults(results) {
+            if (results.length === 0) {
+                hideDropdown();
+                return;
+            }
+
+            searchDropdown.innerHTML = results.map((result, index) =>
+                `<div class="search-item" data-ticker="${result.ticker}" data-index="${index}">
+                    <div class="ticker">${result.ticker}</div>
+                    <div class="company-name">${result.name}</div>
+                </div>`
+            ).join('');
+
+            searchDropdown.classList.add('show');
+            currentHighlight = -1;
+
+            // Add click handlers
+            searchDropdown.querySelectorAll('.search-item').forEach(item => {
+                item.addEventListener('click', () => {
+                    navigateToTicker(item.dataset.ticker);
+                });
+            });
+        }
+
+        function hideDropdown() {
+            searchDropdown.classList.remove('show');
+            currentHighlight = -1;
+        }
+
+        function updateHighlight() {
+            searchDropdown.querySelectorAll('.search-item').forEach((item, index) => {
+                item.classList.toggle('highlighted', index === currentHighlight);
+            });
+        }
+
+        function navigateToTicker(ticker) {
+            window.location.href = `/screener/${ticker}`;
+        }
+
+        // Hide dropdown when clicking outside
+        document.addEventListener('click', function(e) {
+            if (!searchInput.contains(e.target) && !searchDropdown.contains(e.target)) {
+                hideDropdown();
+            }
+        });
+
+        // Error handling
+        function showError(message) {
+            const banner = document.querySelector('.error-banner');
+            if (banner) {
+                banner.textContent = message;
+                banner.classList.add('show');
+                setTimeout(() => banner.classList.remove('show'), 5000);
+            }
+        }
+    </script>
+</body>
+</html>

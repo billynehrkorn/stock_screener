@@ -1,0 +1,149 @@
+{% extends "base.html" %}
+
+{% block title %}Stock Screener - Home{% endblock %}
+
+{% block content %}
+<!-- Hide navigation bar on index page only -->
+<style>
+    .navbar {
+        display: none !important;
+    }
+    .container {
+        padding-top: 10% !important;
+    }
+</style>
+
+<!-- Added colorful mesh gradient background -->
+<div style="
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at 20% 80%, #3b82f6 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, #8b5cf6 0%, transparent 50%),
+                radial-gradient(circle at 40% 40%, #06b6d4 0%, transparent 50%),
+                radial-gradient(circle at 60% 80%, #10b981 0%, transparent 50%),
+                radial-gradient(circle at 90% 60%, #f59e0b 0%, transparent 50%);
+    background-color: #0f172a;
+    z-index: -1;
+    opacity: 0.8;
+"></div>
+
+<div style="text-align: center; max-width: 600px; margin: 4rem auto; position: relative; z-index: 1;">
+    <!-- Changed Stock Screener title color from var(--accent) to #fff -->
+    <h1 style="font-size: 3rem; font-weight: 700; margin-bottom: 1rem; color: #fff;">
+        Stock Screener
+    </h1>
+    <p style="font-size: 1.25rem; color: var(--muted); margin-bottom: 3rem;">
+        Search and analyze stocks with real-time data and interactive charts
+    </p>
+    
+    <div class="card" style="max-width: 500px; margin: 0 auto;">
+        <h2 style="margin-bottom: 1rem; color: var(--text);">Find Your Stock</h2>
+        <div class="search-container">
+            <input type="text" class="search-input" placeholder="Enter ticker symbol or company name..." id="heroSearch" style="font-size: 1.1rem; padding: 1rem;">
+            <div class="search-dropdown" id="heroDropdown"></div>
+        </div>
+        <p style="color: var(--muted); font-size: 0.9rem; margin-top: 1rem;">
+            Try searching for "AAPL", "Tesla", or "Microsoft"
+        </p>
+    </div>
+</div>
+
+<script>
+    // Hero search functionality
+    let heroSearchTimeout;
+    let heroCurrentHighlight = -1;
+    let heroSearchResults = [];
+
+    const heroSearchInput = document.getElementById('heroSearch');
+    const heroSearchDropdown = document.getElementById('heroDropdown');
+
+    heroSearchInput.addEventListener('input', function() {
+        clearTimeout(heroSearchTimeout);
+        const query = this.value.trim();
+        
+        if (query.length < 1) {
+            hideHeroDropdown();
+            return;
+        }
+
+        heroSearchTimeout = setTimeout(() => {
+            fetch(`/search?q=${encodeURIComponent(query)}`)
+                .then(response => response.json())
+                .then(data => {
+                    heroSearchResults = data;
+                    showHeroSearchResults(data);
+                })
+                .catch(error => {
+                    console.error('Search error:', error);
+                    hideHeroDropdown();
+                });
+        }, 250);
+    });
+
+    heroSearchInput.addEventListener('keydown', function(e) {
+        if (e.key === 'ArrowDown') {
+            e.preventDefault();
+            heroCurrentHighlight = Math.min(heroCurrentHighlight + 1, heroSearchResults.length - 1);
+            updateHeroHighlight();
+        } else if (e.key === 'ArrowUp') {
+            e.preventDefault();
+            heroCurrentHighlight = Math.max(heroCurrentHighlight - 1, -1);
+            updateHeroHighlight();
+        } else if (e.key === 'Enter') {
+            e.preventDefault();
+            if (heroCurrentHighlight >= 0 && heroSearchResults[heroCurrentHighlight]) {
+                navigateToTicker(heroSearchResults[heroCurrentHighlight].ticker);
+            } else if (heroSearchResults.length > 0) {
+                navigateToTicker(heroSearchResults[0].ticker);
+            }
+        } else if (e.key === 'Escape') {
+            hideHeroDropdown();
+        }
+    });
+
+    function showHeroSearchResults(results) {
+        if (results.length === 0) {
+            hideHeroDropdown();
+            return;
+        }
+
+        heroSearchDropdown.innerHTML = results.map((result, index) => 
+            `<div class="search-item" data-ticker="${result.ticker}" data-index="${index}">
+                <div class="ticker">${result.ticker}</div>
+                <div class="company-name">${result.name}</div>
+            </div>`
+        ).join('');
+
+        heroSearchDropdown.classList.add('show');
+        heroCurrentHighlight = -1;
+
+        // Add click handlers
+        heroSearchDropdown.querySelectorAll('.search-item').forEach(item => {
+            item.addEventListener('click', () => {
+                navigateToTicker(item.dataset.ticker);
+            });
+        });
+    }
+
+    function hideHeroDropdown() {
+        heroSearchDropdown.classList.remove('show');
+        heroCurrentHighlight = -1;
+    }
+
+    function updateHeroHighlight() {
+        heroSearchDropdown.querySelectorAll('.search-item').forEach((item, index) => {
+            item.classList.toggle('highlighted', index === heroCurrentHighlight);
+        });
+    }
+
+    // Hide dropdown when clicking outside
+    document.addEventListener('click', function(e) {
+        if (!heroSearchInput.contains(e.target) && !heroSearchDropdown.contains(e.target)) {
+            hideHeroDropdown();
+        }
+    });
+</script>
+{% endblock %}

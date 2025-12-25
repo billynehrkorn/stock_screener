@@ -1,0 +1,997 @@
+<!doctype html><meta charset='utf-8'>
+<style>
+:root {
+    --accent: #64b5f6;
+    --border: #444;
+}
+table {
+    border-collapse: collapse;
+    width: 100%;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    border: 1px solid var(--border) !important;
+}
+td, th {
+    border: 1px solid var(--border) !important;
+    padding: 8px 12px;
+    font-size: 12px;
+    color: white !important;
+    text-align: left;
+}
+tr {
+    background-color: #121821 !important;
+}
+/* Force td[colspan] elements to inherit tr background and use white color */
+td[colspan] {
+    background-color: #121821 !important;
+    color: white !important;
+}
+/* Override any inline styles on td elements with colspan */
+td[colspan][style] {
+    background-color: #121821 !important;
+    color: white !important;
+}
+/* Override specific inline color styles */
+td[style*="color:#000000"], td[style*="color: #000000"], td[style*="color:black"], td[style*="color: black"] {
+    color: white !important;
+    background-color: #121821 !important;
+}
+/* Override any inline styles */
+td[style*="color"], th[style*="color"] {
+    color: white !important;
+    background-color: #121821 !important;
+}
+/* Only apply white color to table elements, not globally */
+table * {
+    color: white !important;
+    border-color: var(--border) !important;
+}
+/* Additional border overrides for table elements only */
+table *, table *:before, table *:after {
+    border-color: var(--border) !important;
+}
+</style>
+<table cellpadding="0" cellspacing="0" style='margin: 0px auto; border: 0px currentcolor; width: 100%; font-family: "Times New Roman"; font-size: 8pt; border-collapse: collapse; border-spacing: 0px; text-indent: 0px;'>
+<tr style="font-size: 0px;">
+<td style="width: 91%;"/>
+<td style="width: 1%; vertical-align: bottom;"/>
+<td/>
+<td/>
+<td/>
+<td style="width: 1%; vertical-align: bottom;"/>
+<td/>
+<td/>
+<td/>
+<td style="width: 1%; vertical-align: bottom;"/>
+<td/>
+<td/>
+<td/> </tr>
+<tr style="font-family: Times New Roman; font-size: 8pt; page-break-inside: avoid;">
+<td rowspan="2" style="vertical-align: bottom; padding-bottom: 0.5pt;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"> </div></td>
+<td style="vertical-align: bottom; padding-bottom: 0.5pt;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"> </div></td>
+<td colspan="11" style="vertical-align: bottom; border-bottom: 1pt solid rgb(0, 0, 0);;text-align:center;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"><div style="font-weight:bold;display:inline;">Years Ended December 31,</div></div></div></td> </tr>
+<tr style="font-family: Times New Roman; font-size: 8pt; page-break-inside: avoid;">
+<td style="vertical-align: bottom; padding-bottom: 0.5pt;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"> </div></td>
+<td colspan="3" style="vertical-align: bottom; border-bottom: 1pt solid rgb(0, 0, 0);;text-align:center;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"><div style="font-weight:bold;display:inline;">2021</div></div></div></td>
+<td style="vertical-align: bottom; padding-bottom: 0.5pt;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"> </div></td>
+<td colspan="3" style="vertical-align: bottom; border-bottom: 1pt solid rgb(0, 0, 0);;text-align:center;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"><div style="font-weight:bold;display:inline;">2020</div></div></div></td>
+<td style="vertical-align: bottom; padding-bottom: 0.5pt;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"> </div></td>
+<td colspan="3" style="vertical-align: bottom; border-bottom: 1pt solid rgb(0, 0, 0);;text-align:center;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"><div style="font-weight:bold;display:inline;">2019</div></div></div></td> </tr>
+<tr style="font-size: 1pt;">
+<td style="height: 1.5pt;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"/></td>
+<td colspan="4" style="height: 1.5pt;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"/></td>
+<td colspan="4" style="height: 1.5pt;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"/></td>
+<td colspan="4" style="height: 1.5pt;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"/></td> </tr>
+<tr style="font-size: 1pt;">
+<td style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td> </tr>
+<tr style="font-family: Times New Roman; font-size: 8pt; page-break-inside: avoid; background-color: rgb(229, 229, 229);">
+<td style="vertical-align: top; width: 67%;"> <div style='text-indent: -1em; font-family: "Times New Roman"; font-size: 8pt; margin-top: 0pt; margin-bottom: 0pt; margin-left: 1.5em; line-height: normal;'><div style="font-weight:bold;display:inline;"><div style='font-family: "Times New Roman"; font-size: 8pt; letter-spacing: 0px; top: 0px;;display:inline;'>Operating activities</div></div></div> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px;'> </td> </tr>
+<tr style="font-size: 1pt;">
+<td style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td> </tr>
+<tr style="font-family: Times New Roman; font-size: 8pt; page-break-inside: avoid;">
+<td style="vertical-align: top; width: 67%;"> <div style='text-indent: -1em; font-family: "Times New Roman"; font-size: 8pt; margin-top: 0pt; margin-bottom: 0pt; margin-left: 1.5em; line-height: normal;'><div style='font-family: "Times New Roman"; font-size: 8pt; letter-spacing: 0px; top: 0px;;display:inline;'>Net loss</div></div> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> $</td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2021To12_31_2021" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:NetIncomeLoss" scale="3" sign="-" unitRef="Unit_USD">520,379</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;">) </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> $</td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2020To12_31_2020" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:NetIncomeLoss" scale="3" sign="-" unitRef="Unit_USD">1,166,391</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;">) </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> $</td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2019To12_31_2019" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:NetIncomeLoss" scale="3" sign="-" unitRef="Unit_USD">579,646</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;">) <div style="letter-spacing: 0px; top: 0px;;display:inline;">  </div></td> </tr>
+<tr style="font-size: 1pt;">
+<td style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td> </tr>
+<tr style="font-family: Times New Roman; font-size: 8pt; page-break-inside: avoid; background-color: rgb(229, 229, 229);">
+<td style="vertical-align: top; width: 67%;"> <div style='text-indent: -1em; font-family: "Times New Roman"; font-size: 8pt; margin-top: 0pt; margin-bottom: 0pt; margin-left: 1.5em; line-height: normal;'><div style='font-family: "Times New Roman"; font-size: 8pt; letter-spacing: 0px; top: 0px;;display:inline;'>Adjustments to reconcile net loss to net cash provided by (used in) operating activities:</div></div> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px;'> </td> </tr>
+<tr style="font-size: 1pt;">
+<td style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td> </tr>
+<tr style="font-family: Times New Roman; font-size: 8pt; page-break-inside: avoid;">
+<td style="vertical-align: top; width: 67%;"> <div style='text-indent: -1em; font-family: "Times New Roman"; font-size: 8pt; margin-top: 0pt; margin-bottom: 0pt; margin-left: 3.5em; line-height: normal;'><div style='font-family: "Times New Roman"; font-size: 8pt; letter-spacing: 0px; top: 0px;;display:inline;'>Depreciation and amortization</div></div> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2021To12_31_2021" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:DepreciationDepletionAndAmortization" scale="3" unitRef="Unit_USD">14,897</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2020To12_31_2020" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:DepreciationDepletionAndAmortization" scale="3" unitRef="Unit_USD">13,871</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2019To12_31_2019" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:DepreciationDepletionAndAmortization" scale="3" unitRef="Unit_USD">12,255</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td> </tr>
+<tr style="font-size: 1pt;">
+<td style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td> </tr>
+<tr style="font-family: Times New Roman; font-size: 8pt; page-break-inside: avoid; background-color: rgb(229, 229, 229);">
+<td style="vertical-align: top; width: 67%;"> <div style='text-indent: -1em; font-family: "Times New Roman"; font-size: 8pt; margin-top: 0pt; margin-bottom: 0pt; margin-left: 3.5em; line-height: normal;'><div style='font-family: "Times New Roman"; font-size: 8pt; letter-spacing: 0px; top: 0px;;display:inline;'>Stock-based compensation</div></div> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2021To12_31_2021" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:ShareBasedCompensation" scale="3" unitRef="Unit_USD">778,215</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2020To12_31_2020" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:ShareBasedCompensation" scale="3" unitRef="Unit_USD">1,270,702</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2019To12_31_2019" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:ShareBasedCompensation" scale="3" unitRef="Unit_USD">241,970</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td> </tr>
+<tr style="font-size: 1pt;">
+<td style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td> </tr>
+<tr style="font-family: Times New Roman; font-size: 8pt; page-break-inside: avoid;">
+<td style="vertical-align: top; width: 67%;"> <div style='text-indent: -1em; font-family: "Times New Roman"; font-size: 8pt; margin-top: 0pt; margin-bottom: 0pt; margin-left: 3.5em; line-height: normal;'>Deferred income taxes</div> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2021To12_31_2021" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:DeferredIncomeTaxExpenseBenefit" scale="3" unitRef="Unit_USD">43,316</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2020To12_31_2020" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:DeferredIncomeTaxExpenseBenefit" scale="3" sign="-" unitRef="Unit_USD">20,385</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;">) </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2019To12_31_2019" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:DeferredIncomeTaxExpenseBenefit" scale="3" sign="-" unitRef="Unit_USD">7,199</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;">) </td> </tr>
+<tr style="font-size: 1pt;">
+<td style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td> </tr>
+<tr style="font-family: Times New Roman; font-size: 8pt; page-break-inside: avoid; background-color: rgb(229, 229, 229);">
+<td style="vertical-align: top; width: 67%;"> <div style='text-indent: -1em; font-family: "Times New Roman"; font-size: 8pt; margin-top: 0pt; margin-bottom: 0pt; margin-left: 3.5em; line-height: normal;'><div style='font-family: "Times New Roman"; font-size: 8pt; letter-spacing: 0px; top: 0px;;display:inline;'>Impairment of assets held for sale</div></div> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2021To12_31_2021" decimals="-3" format="ixt:zerodash" name="us-gaap:AssetImpairmentCharges" scale="3" unitRef="Unit_USD">—</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2020To12_31_2020" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:AssetImpairmentCharges" scale="3" unitRef="Unit_USD">674</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2019To12_31_2019" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:AssetImpairmentCharges" scale="3" unitRef="Unit_USD">23,407</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td> </tr>
+<tr style="font-size: 1pt;">
+<td style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td> </tr>
+<tr style="font-family: Times New Roman; font-size: 8pt; page-break-inside: avoid;">
+<td style="vertical-align: top; width: 67%;"> <div style='text-indent: -1em; font-family: "Times New Roman"; font-size: 8pt; margin-top: 0pt; margin-bottom: 0pt; margin-left: 3.5em; line-height: normal;'><div style="white-space: nowrap; letter-spacing: 0px; top: 0px;;display:inline;">Non-cash</div> operating lease expense</div> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2021To12_31_2021" decimals="-3" format="ixt:numdotdecimal" name="pltr:NoncashOperatingLeaseCost" scale="3" unitRef="Unit_USD">33,821</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2020To12_31_2020" decimals="-3" format="ixt:numdotdecimal" name="pltr:NoncashOperatingLeaseCost" scale="3" unitRef="Unit_USD">35,049</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2019To12_31_2019" decimals="-3" format="ixt:zerodash" name="pltr:NoncashOperatingLeaseCost" scale="3" unitRef="Unit_USD">—</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td> </tr>
+<tr style="font-size: 1pt;">
+<td style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td> </tr>
+<tr style="font-family: Times New Roman; font-size: 8pt; page-break-inside: avoid; background-color: rgb(229, 229, 229);">
+<td style="vertical-align: top; width: 67%;"> <div style='text-indent: -1em; font-family: "Times New Roman"; font-size: 8pt; margin-top: 0pt; margin-bottom: 0pt; margin-left: 3.5em; line-height: normal;'><div style='font-family: "Times New Roman"; font-size: 8pt; letter-spacing: 0px; top: 0px;;display:inline;'>Unrealized and realized loss (gain) from marketable securities, net</div></div> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2021To12_31_2021" decimals="-3" format="ixt:numdotdecimal" name="pltr:UnrealizedAndRealizedLossGainFromMarketableSecuritiesNet" scale="3" sign="-" unitRef="Unit_USD">73,311</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2020To12_31_2020" decimals="-3" format="ixt:zerodash" name="pltr:UnrealizedAndRealizedLossGainFromMarketableSecuritiesNet" scale="3" unitRef="Unit_USD">—</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2019To12_31_2019" decimals="-3" format="ixt:zerodash" name="pltr:UnrealizedAndRealizedLossGainFromMarketableSecuritiesNet" scale="3" unitRef="Unit_USD">—</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td> </tr>
+<tr style="font-size: 1pt;">
+<td style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td> </tr>
+<tr style="font-family: Times New Roman; font-size: 8pt; page-break-inside: avoid;">
+<td style="vertical-align: top; width: 67%;"> <div style='text-indent: -1em; font-family: "Times New Roman"; font-size: 8pt; margin-top: 0pt; margin-bottom: 0pt; margin-left: 3.5em; line-height: normal;'><div style='font-family: "Times New Roman"; font-size: 8pt; letter-spacing: 0px; top: 0px;;display:inline;'>Other operating activities</div></div> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2021To12_31_2021" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:OtherOperatingActivitiesCashFlowStatement" scale="3" unitRef="Unit_USD">2,722</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2020To12_31_2020" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:OtherOperatingActivitiesCashFlowStatement" scale="3" unitRef="Unit_USD">3,606</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2019To12_31_2019" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:OtherOperatingActivitiesCashFlowStatement" scale="3" unitRef="Unit_USD">2,772</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td> </tr>
+<tr style="font-size: 1pt;">
+<td style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td> </tr>
+<tr style="font-family: Times New Roman; font-size: 8pt; page-break-inside: avoid; background-color: rgb(229, 229, 229);">
+<td style="vertical-align: top; width: 67%;"> <div style='text-indent: -1em; font-family: "Times New Roman"; font-size: 8pt; margin-top: 0pt; margin-bottom: 0pt; margin-left: 3.5em; line-height: normal;'><div style='font-family: "Times New Roman"; font-size: 8pt; letter-spacing: 0px; top: 0px;;display:inline;'>Changes in operating assets and liabilities:</div></div> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px;'> </td> </tr>
+<tr style="font-size: 1pt;">
+<td style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td> </tr>
+<tr style="font-family: Times New Roman; font-size: 8pt; page-break-inside: avoid;">
+<td style="vertical-align: top; width: 67%;"> <div style='text-indent: -1em; font-family: "Times New Roman"; font-size: 8pt; margin-top: 0pt; margin-bottom: 0pt; margin-left: 5.5em; line-height: normal;'><div style='font-family: "Times New Roman"; font-size: 8pt; letter-spacing: 0px; top: 0px;;display:inline;'>Accounts receivable</div></div> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2021To12_31_2021" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:IncreaseDecreaseInAccountsReceivable" scale="3" unitRef="Unit_USD">35,237</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;">) </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2020To12_31_2020" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:IncreaseDecreaseInAccountsReceivable" scale="3" unitRef="Unit_USD">108,476</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;">) </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2019To12_31_2019" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:IncreaseDecreaseInAccountsReceivable" scale="3" unitRef="Unit_USD">23,905</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;">) </td> </tr>
+<tr style="font-size: 1pt;">
+<td style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td> </tr>
+<tr style="font-family: Times New Roman; font-size: 8pt; page-break-inside: avoid; background-color: rgb(229, 229, 229);">
+<td style="vertical-align: top; width: 67%;"> <div style='text-indent: -1em; font-family: "Times New Roman"; font-size: 8pt; margin-top: 0pt; margin-bottom: 0pt; margin-left: 5.5em; line-height: normal;'><div style='font-family: "Times New Roman"; font-size: 8pt; letter-spacing: 0px; top: 0px;;display:inline;'>Prepaid expenses and other current assets</div></div> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2021To12_31_2021" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:IncreaseDecreaseInPrepaidDeferredExpenseAndOtherAssets" scale="3" unitRef="Unit_USD">10,929</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;">) </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2020To12_31_2020" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:IncreaseDecreaseInPrepaidDeferredExpenseAndOtherAssets" scale="3" unitRef="Unit_USD">18,565</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;">) </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2019To12_31_2019" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:IncreaseDecreaseInPrepaidDeferredExpenseAndOtherAssets" scale="3" sign="-" unitRef="Unit_USD">18,809</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td> </tr>
+<tr style="font-size: 1pt;">
+<td style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td> </tr>
+<tr style="font-family: Times New Roman; font-size: 8pt; page-break-inside: avoid;">
+<td style="vertical-align: top; width: 67%;"> <div style='text-indent: -1em; font-family: "Times New Roman"; font-size: 8pt; margin-top: 0pt; margin-bottom: 0pt; margin-left: 5.5em; line-height: normal;'><div style='font-family: "Times New Roman"; font-size: 8pt; letter-spacing: 0px; top: 0px;;display:inline;'>Other assets</div></div> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2021To12_31_2021" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:IncreaseDecreaseInOtherNoncurrentAssets" scale="3" unitRef="Unit_USD">3,345</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;">)</td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2020To12_31_2020" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:IncreaseDecreaseInOtherNoncurrentAssets" scale="3" unitRef="Unit_USD">8,605</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;">) </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2019To12_31_2019" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:IncreaseDecreaseInOtherNoncurrentAssets" scale="3" unitRef="Unit_USD">22,251</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;">) </td> </tr>
+<tr style="font-size: 1pt;">
+<td style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td> </tr>
+<tr style="font-family: Times New Roman; font-size: 8pt; page-break-inside: avoid; background-color: rgb(229, 229, 229);">
+<td style="vertical-align: top; width: 67%;"> <div style='text-indent: -1em; font-family: "Times New Roman"; font-size: 8pt; margin-top: 0pt; margin-bottom: 0pt; margin-left: 5.5em; line-height: normal;'><div style='font-family: "Times New Roman"; font-size: 8pt; letter-spacing: 0px; top: 0px;;display:inline;'>Accounts payable</div></div> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2021To12_31_2021" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:IncreaseDecreaseInAccountsPayable" scale="3" unitRef="Unit_USD">57,767</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2020To12_31_2020" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:IncreaseDecreaseInAccountsPayable" scale="3" sign="-" unitRef="Unit_USD">34,681</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;">) </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2019To12_31_2019" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:IncreaseDecreaseInAccountsPayable" scale="3" unitRef="Unit_USD">23,424</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td> </tr>
+<tr style="font-size: 1pt;">
+<td style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td> </tr>
+<tr style="font-family: Times New Roman; font-size: 8pt; page-break-inside: avoid;">
+<td style="vertical-align: top; width: 67%;"> <div style='text-indent: -1em; font-family: "Times New Roman"; font-size: 8pt; margin-top: 0pt; margin-bottom: 0pt; margin-left: 5.5em; line-height: normal;'><div style='font-family: "Times New Roman"; font-size: 8pt; letter-spacing: 0px; top: 0px;;display:inline;'>Accrued liabilities</div></div> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2021To12_31_2021" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:IncreaseDecreaseInAccruedLiabilities" scale="3" unitRef="Unit_USD">15,245</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2020To12_31_2020" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:IncreaseDecreaseInAccruedLiabilities" scale="3" unitRef="Unit_USD">38,505</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2019To12_31_2019" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:IncreaseDecreaseInAccruedLiabilities" scale="3" unitRef="Unit_USD">3,733</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td> </tr>
+<tr style="font-size: 1pt;">
+<td style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td> </tr>
+<tr style="font-family: Times New Roman; font-size: 8pt; page-break-inside: avoid; background-color: rgb(229, 229, 229);">
+<td style="vertical-align: top; width: 67%;"> <div style='text-indent: -1em; font-family: "Times New Roman"; font-size: 8pt; margin-top: 0pt; margin-bottom: 0pt; margin-left: 5.5em; line-height: normal;'><div style='font-family: "Times New Roman"; font-size: 8pt; letter-spacing: 0px; top: 0px;;display:inline;'>Deferred revenue, current and noncurrent</div></div> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2021To12_31_2021" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:IncreaseDecreaseInDeferredRevenue" scale="3" unitRef="Unit_USD">24,732</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2020To12_31_2020" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:IncreaseDecreaseInDeferredRevenue" scale="3" sign="-" unitRef="Unit_USD">30,905</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;">) </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2019To12_31_2019" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:IncreaseDecreaseInDeferredRevenue" scale="3" sign="-" unitRef="Unit_USD">134,396</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;">) </td> </tr>
+<tr style="font-size: 1pt;">
+<td style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td> </tr>
+<tr style="font-family: Times New Roman; font-size: 8pt; page-break-inside: avoid;">
+<td style="vertical-align: top; width: 67%;"> <div style='text-indent: -1em; font-family: "Times New Roman"; font-size: 8pt; margin-top: 0pt; margin-bottom: 0pt; margin-left: 5.5em; line-height: normal;'><div style='font-family: "Times New Roman"; font-size: 8pt; letter-spacing: 0px; top: 0px;;display:inline;'>Customer deposits, current and noncurrent</div></div> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2021To12_31_2021" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:IncreaseDecreaseInContractWithCustomerLiability" scale="3" sign="-" unitRef="Unit_USD">104,944</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;">) </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2020To12_31_2020" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:IncreaseDecreaseInContractWithCustomerLiability" scale="3" sign="-" unitRef="Unit_USD">230,873</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;">) </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2019To12_31_2019" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:IncreaseDecreaseInContractWithCustomerLiability" scale="3" unitRef="Unit_USD">279,226</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td> </tr>
+<tr style="font-size: 1pt;">
+<td style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td> </tr>
+<tr style="font-family: Times New Roman; font-size: 8pt; page-break-inside: avoid; background-color: rgb(229, 229, 229);">
+<td style="vertical-align: top; width: 67%;"> <div style='text-indent: -1em; font-family: "Times New Roman"; font-size: 8pt; margin-top: 0pt; margin-bottom: 0pt; margin-left: 5.5em; line-height: normal;'><div style='font-family: "Times New Roman"; font-size: 8pt; letter-spacing: 0px; top: 0px;;display:inline;'>Operating lease liabilities, current and noncurrent</div></div> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2021To12_31_2021" decimals="-3" format="ixt:numdotdecimal" name="pltr:IncreaseDecreaseInOperatingLeaseLiabilityCurrentAndNoncurrent" scale="3" sign="-" unitRef="Unit_USD">32,156</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;">) </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2020To12_31_2020" decimals="-3" format="ixt:numdotdecimal" name="pltr:IncreaseDecreaseInOperatingLeaseLiabilityCurrentAndNoncurrent" scale="3" sign="-" unitRef="Unit_USD">43,639</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;">) </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2019To12_31_2019" decimals="-3" format="ixt:zerodash" name="pltr:IncreaseDecreaseInOperatingLeaseLiabilityCurrentAndNoncurrent" scale="3" unitRef="Unit_USD">—</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td> </tr>
+<tr style="font-size: 1pt;">
+<td style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td> </tr>
+<tr style="font-family: Times New Roman; font-size: 8pt; page-break-inside: avoid;">
+<td style="vertical-align: top; width: 67%;"> <div style='text-indent: -1em; font-family: "Times New Roman"; font-size: 8pt; margin-top: 0pt; margin-bottom: 0pt; margin-left: 5.5em; line-height: normal;'><div style='font-family: "Times New Roman"; font-size: 8pt; letter-spacing: 0px; top: 0px;;display:inline;'>Other noncurrent liabilities</div></div> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2021To12_31_2021" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:IncreaseDecreaseInOtherNoncurrentLiabilities" scale="3" sign="-" unitRef="Unit_USD">3,185</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;">) </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2020To12_31_2020" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:IncreaseDecreaseInOtherNoncurrentLiabilities" scale="3" unitRef="Unit_USD">3,505</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2019To12_31_2019" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:IncreaseDecreaseInOtherNoncurrentLiabilities" scale="3" sign="-" unitRef="Unit_USD">3,414</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap; border-bottom: 0.75pt solid black;">) </td> </tr>
+<tr style="font-size: 1px; background-color: rgb(229, 229, 229);">
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px; width: 67%;'> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style="vertical-align: bottom;"> <div style="margin-top: 0pt; margin-bottom: 0pt; border-top: 1px solid rgb(0, 0, 0); line-height: normal;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"> </div></div> </td>
+<td style="vertical-align: bottom;"> <div style="margin-top: 0pt; margin-bottom: 0pt; border-top: 1px solid rgb(0, 0, 0); line-height: normal;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"> </div></div> </td>
+<td> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom;"> <div style="margin-top: 0pt; margin-bottom: 0pt; border-top: 1px solid rgb(0, 0, 0); line-height: normal;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"> </div></div> </td>
+<td style="vertical-align: bottom;"> <div style="margin-top: 0pt; margin-bottom: 0pt; border-top: 1px solid rgb(0, 0, 0); line-height: normal;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"> </div></div> </td>
+<td> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom;"> <div style="margin-top: 0pt; margin-bottom: 0pt; border-top: 1px solid rgb(0, 0, 0); line-height: normal;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"> </div></div> </td>
+<td style="vertical-align: bottom;"> <div style="margin-top: 0pt; margin-bottom: 0pt; border-top: 1px solid rgb(0, 0, 0); line-height: normal;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"> </div></div> </td>
+<td> </td> </tr>
+<tr style="font-family: Times New Roman; font-size: 8pt; page-break-inside: avoid; background-color: rgb(229, 229, 229);">
+<td style="vertical-align: top; width: 67%;"> <div style='text-indent: -1em; font-family: "Times New Roman"; font-size: 8pt; margin-top: 0pt; margin-bottom: 0pt; margin-left: 1.5em; line-height: normal;'><div style='font-family: "Times New Roman"; font-size: 8pt; letter-spacing: 0px; top: 0px;;display:inline;'>Net cash provided by (used in) operating activities</div></div> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2021To12_31_2021" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:NetCashProvidedByUsedInOperatingActivities" scale="3" unitRef="Unit_USD">333,851</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2020To12_31_2020" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:NetCashProvidedByUsedInOperatingActivities" scale="3" sign="-" unitRef="Unit_USD">296,608</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;">) </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2019To12_31_2019" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:NetCashProvidedByUsedInOperatingActivities" scale="3" sign="-" unitRef="Unit_USD">165,215</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;">) </td> </tr>
+<tr style="font-size: 1pt;">
+<td style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td> </tr>
+<tr style="font-family: Times New Roman; font-size: 8pt; page-break-inside: avoid;">
+<td style="vertical-align: top; width: 67%;"> <div style='text-indent: -1em; font-family: "Times New Roman"; font-size: 8pt; margin-top: 0pt; margin-bottom: 0pt; margin-left: 1.5em; line-height: normal;'><div style="font-weight:bold;display:inline;"><div style='font-family: "Times New Roman"; font-size: 8pt; letter-spacing: 0px; top: 0px;;display:inline;'>Investing activities</div></div></div> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px;'> </td> </tr>
+<tr style="font-size: 1pt;">
+<td style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td> </tr>
+<tr style="font-family: Times New Roman; font-size: 8pt; page-break-inside: avoid; background-color: rgb(229, 229, 229);">
+<td style="vertical-align: top; width: 67%;"> <div style='text-indent: -1em; font-family: "Times New Roman"; font-size: 8pt; margin-top: 0pt; margin-bottom: 0pt; margin-left: 1.5em; line-height: normal;'><div style='font-family: "Times New Roman"; font-size: 8pt; letter-spacing: 0px; top: 0px;;display:inline;'>Purchases of property and equipment</div></div> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2021To12_31_2021" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:PaymentsToAcquirePropertyPlantAndEquipment" scale="3" unitRef="Unit_USD">12,627</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;">) </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2020To12_31_2020" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:PaymentsToAcquirePropertyPlantAndEquipment" scale="3" unitRef="Unit_USD">12,236</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;">) </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2019To12_31_2019" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:PaymentsToAcquirePropertyPlantAndEquipment" scale="3" unitRef="Unit_USD">13,096</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;">) </td> </tr>
+<tr style="font-size: 1pt;">
+<td style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td> </tr>
+<tr style="font-family: Times New Roman; font-size: 8pt; page-break-inside: avoid;">
+<td style="vertical-align: top; width: 67%;"> <div style='text-indent: -1em; font-family: "Times New Roman"; font-size: 8pt; margin-top: 0pt; margin-bottom: 0pt; margin-left: 1.5em; line-height: normal;'><div style='font-family: "Times New Roman"; font-size: 8pt; letter-spacing: 0px; top: 0px;;display:inline;'>Purchases of marketable securities</div></div> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2021To12_31_2021" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:PaymentsToAcquireMarketableSecurities" scale="3" unitRef="Unit_USD">308,315</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;">) </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2020To12_31_2020" decimals="-3" format="ixt:zerodash" name="us-gaap:PaymentsToAcquireMarketableSecurities" scale="3" unitRef="Unit_USD">—</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2019To12_31_2019" decimals="-3" format="ixt:zerodash" name="us-gaap:PaymentsToAcquireMarketableSecurities" scale="3" unitRef="Unit_USD">—</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td> </tr>
+<tr style="font-size: 1pt;">
+<td style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td> </tr>
+<tr style="font-family: Times New Roman; font-size: 8pt; page-break-inside: avoid; background-color: rgb(229, 229, 229);">
+<td style="vertical-align: top; width: 67%;"> <div style='text-indent: -1em; font-family: "Times New Roman"; font-size: 8pt; margin-top: 0pt; margin-bottom: 0pt; margin-left: 1.5em; line-height: normal;'><div style='font-family: "Times New Roman"; font-size: 8pt; letter-spacing: 0px; top: 0px;;display:inline;'>Purchases of equity method investments</div></div> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2021To12_31_2021" decimals="-3" format="ixt:zerodash" name="us-gaap:PaymentsToAcquireEquityMethodInvestments" scale="3" unitRef="Unit_USD">—</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2020To12_31_2020" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:PaymentsToAcquireEquityMethodInvestments" scale="3" unitRef="Unit_USD">2,934</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;">) </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2019To12_31_2019" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:PaymentsToAcquireEquityMethodInvestments" scale="3" unitRef="Unit_USD">25,868</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;">) </td> </tr>
+<tr style="font-size: 1pt;">
+<td style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td> </tr>
+<tr style="font-family: Times New Roman; font-size: 8pt; page-break-inside: avoid;">
+<td style="vertical-align: top; width: 67%;"> <div style='text-indent: -1em; font-family: "Times New Roman"; font-size: 8pt; margin-top: 0pt; margin-bottom: 0pt; margin-left: 1.5em; line-height: normal;'><div style='font-family: "Times New Roman"; font-size: 8pt; letter-spacing: 0px; top: 0px;;display:inline;'>Return of capital from equity method investment</div></div> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2021To12_31_2021" decimals="-3" format="ixt:zerodash" name="us-gaap:ProceedsFromEquityMethodInvestmentDividendsOrDistributionsReturnOfCapital" scale="3" unitRef="Unit_USD">—</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2020To12_31_2020" decimals="-3" format="ixt:zerodash" name="us-gaap:ProceedsFromEquityMethodInvestmentDividendsOrDistributionsReturnOfCapital" scale="3" unitRef="Unit_USD">—</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2019To12_31_2019" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:ProceedsFromEquityMethodInvestmentDividendsOrDistributionsReturnOfCapital" scale="3" unitRef="Unit_USD">17,000</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td> </tr>
+<tr style="font-size: 1pt;">
+<td style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td> </tr>
+<tr style="font-family: Times New Roman; font-size: 8pt; page-break-inside: avoid; background-color: rgb(229, 229, 229);">
+<td style="vertical-align: top; width: 67%;"> <div style='text-indent: -1em; font-family: "Times New Roman"; font-size: 8pt; margin-top: 0pt; margin-bottom: 0pt; margin-left: 1.5em; line-height: normal;'><div style='font-family: "Times New Roman"; font-size: 8pt; letter-spacing: 0px; top: 0px;;display:inline;'>Purchases of alternative investments</div></div> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2021To12_31_2021" decimals="-3" format="ixt:numdotdecimal" name="pltr:PurchasesOfAlternativeInvestments" scale="3" unitRef="Unit_USD">50,941</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;">) </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2020To12_31_2020" decimals="-3" format="ixt:zerodash" name="pltr:PurchasesOfAlternativeInvestments" scale="3" unitRef="Unit_USD">—</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2019To12_31_2019" decimals="-3" format="ixt:zerodash" name="pltr:PurchasesOfAlternativeInvestments" scale="3" unitRef="Unit_USD">—</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td> </tr>
+<tr style="font-size: 1pt;">
+<td style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td> </tr>
+<tr style="font-family: Times New Roman; font-size: 8pt; page-break-inside: avoid;">
+<td style="vertical-align: top; width: 67%;"> <div style='text-indent: -1em; font-family: "Times New Roman"; font-size: 8pt; margin-top: 0pt; margin-bottom: 0pt; margin-left: 1.5em; line-height: normal;'><div style='font-family: "Times New Roman"; font-size: 8pt; letter-spacing: 0px; top: 0px;;display:inline;'>Purchases of privately-held securities</div></div> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2021To12_31_2021" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:PaymentsToAcquireOtherInvestments" scale="3" unitRef="Unit_USD">23,009</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;">) </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2020To12_31_2020" decimals="-3" format="ixt:zerodash" name="us-gaap:PaymentsToAcquireOtherInvestments" scale="3" unitRef="Unit_USD">—</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2019To12_31_2019" decimals="-3" format="ixt:zerodash" name="us-gaap:PaymentsToAcquireOtherInvestments" scale="3" unitRef="Unit_USD">—</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td> </tr>
+<tr style="font-size: 1pt;">
+<td style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td> </tr>
+<tr style="font-family: Times New Roman; font-size: 8pt; page-break-inside: avoid; background-color: rgb(229, 229, 229);">
+<td style="vertical-align: top; width: 67%;"> <div style='text-indent: -1em; font-family: "Times New Roman"; font-size: 8pt; margin-top: 0pt; margin-bottom: 0pt; margin-left: 1.5em; line-height: normal;'><div style='font-family: "Times New Roman"; font-size: 8pt; letter-spacing: 0px; top: 0px;;display:inline;'>Other investing activities</div></div> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2021To12_31_2021" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:PaymentsForProceedsFromOtherInvestingActivities" scale="3" unitRef="Unit_USD">3,020</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;">) </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2020To12_31_2020" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:PaymentsForProceedsFromOtherInvestingActivities" scale="3" sign="-" unitRef="Unit_USD">250</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2019To12_31_2019" decimals="-3" format="ixt:zerodash" name="us-gaap:PaymentsForProceedsFromOtherInvestingActivities" scale="3" unitRef="Unit_USD">—</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td> </tr>
+<tr style="font-size: 1px; background-color: rgb(229, 229, 229);">
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px; width: 67%;'> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style="vertical-align: bottom;"> <div style="margin-top: 0pt; margin-bottom: 0pt; border-top: 1px solid rgb(0, 0, 0); line-height: normal;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"> </div></div> </td>
+<td style="vertical-align: bottom;"> <div style="margin-top: 0pt; margin-bottom: 0pt; border-top: 1px solid rgb(0, 0, 0); line-height: normal;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"> </div></div> </td>
+<td> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom;"> <div style="margin-top: 0pt; margin-bottom: 0pt; border-top: 1px solid rgb(0, 0, 0); line-height: normal;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"> </div></div> </td>
+<td style="vertical-align: bottom;"> <div style="margin-top: 0pt; margin-bottom: 0pt; border-top: 1px solid rgb(0, 0, 0); line-height: normal;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"> </div></div> </td>
+<td> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom;"> <div style="margin-top: 0pt; margin-bottom: 0pt; border-top: 1px solid rgb(0, 0, 0); line-height: normal;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"> </div></div> </td>
+<td style="vertical-align: bottom;"> <div style="margin-top: 0pt; margin-bottom: 0pt; border-top: 1px solid rgb(0, 0, 0); line-height: normal;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"> </div></div> </td>
+<td style="vertical-align: bottom;"> <div style="margin-top: 0pt; margin-bottom: 0pt; border-top: 1px solid rgb(0, 0, 0); line-height: normal;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"> </div></div> </td> </tr>
+<tr style="font-family: Times New Roman; font-size: 8pt; page-break-inside: avoid;">
+<td style="vertical-align: top; width: 67%;"> <div style='text-indent: -1em; font-family: "Times New Roman"; font-size: 8pt; margin-top: 0pt; margin-bottom: 0pt; margin-left: 1.5em; line-height: normal;'><div style='font-family: "Times New Roman"; font-size: 8pt; letter-spacing: 0px; top: 0px;;display:inline;'>Net cash used in investing activities</div></div> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2021To12_31_2021" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:NetCashProvidedByUsedInInvestingActivities" scale="3" sign="-" unitRef="Unit_USD">397,912</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;">) </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2020To12_31_2020" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:NetCashProvidedByUsedInInvestingActivities" scale="3" sign="-" unitRef="Unit_USD">14,920</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;">) </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2019To12_31_2019" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:NetCashProvidedByUsedInInvestingActivities" scale="3" sign="-" unitRef="Unit_USD">21,964</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;">) </td> </tr>
+<tr style="font-size: 1pt;">
+<td style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td> </tr>
+<tr style="font-family: Times New Roman; font-size: 8pt; page-break-inside: avoid; background-color: rgb(229, 229, 229);">
+<td style="vertical-align: top; width: 67%;"> <div style='text-indent: -1em; font-family: "Times New Roman"; font-size: 8pt; margin-top: 0pt; margin-bottom: 0pt; margin-left: 1.5em; line-height: normal;'><div style="font-weight:bold;display:inline;"><div style='font-family: "Times New Roman"; font-size: 8pt; letter-spacing: 0px; top: 0px;;display:inline;'>Financing activities</div></div></div> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px;'> </td> </tr>
+<tr style="font-size: 1pt;">
+<td style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td> </tr>
+<tr style="font-family: Times New Roman; font-size: 8pt; page-break-inside: avoid;">
+<td style="vertical-align: top; width: 67%;"> <div style='text-indent: -1em; font-family: "Times New Roman"; font-size: 8pt; margin-top: 0pt; margin-bottom: 0pt; margin-left: 1.5em; line-height: normal;'><div style='font-family: "Times New Roman"; font-size: 8pt; letter-spacing: 0px; top: 0px;;display:inline;'>Proceeds from the issuance of common stock, net of issuance costs</div></div> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2021To12_31_2021" decimals="-3" format="ixt:zerodash" name="us-gaap:ProceedsFromSaleOfOtherAssetsInvestingActivities" scale="3" unitRef="Unit_USD">—</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2020To12_31_2020" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:ProceedsFromSaleOfOtherAssetsInvestingActivities" scale="3" unitRef="Unit_USD">942,529</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2019To12_31_2019" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:ProceedsFromSaleOfOtherAssetsInvestingActivities" scale="3" unitRef="Unit_USD">100,000</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td> </tr>
+<tr style="font-size: 1pt;">
+<td style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td> </tr>
+<tr style="font-family: Times New Roman; font-size: 8pt; page-break-inside: avoid; background-color: rgb(229, 229, 229);">
+<td style="vertical-align: top; width: 67%;"> <div style='text-indent: -1em; font-family: "Times New Roman"; font-size: 8pt; margin-top: 0pt; margin-bottom: 0pt; margin-left: 1.5em; line-height: normal;'><div style='font-family: "Times New Roman"; font-size: 8pt; letter-spacing: 0px; top: 0px;;display:inline;'>Proceeds from issuance of debt, net of issuance costs</div></div> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2021To12_31_2021" decimals="-3" format="ixt:zerodash" name="us-gaap:ProceedsFromIssuanceOfCommonStock" scale="3" unitRef="Unit_USD">—</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2020To12_31_2020" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:ProceedsFromIssuanceOfCommonStock" scale="3" unitRef="Unit_USD">199,369</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2019To12_31_2019" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:ProceedsFromIssuanceOfCommonStock" scale="3" unitRef="Unit_USD">544,413</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td> </tr>
+<tr style="font-size: 1pt;">
+<td style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td> </tr>
+<tr style="font-family: Times New Roman; font-size: 8pt; page-break-inside: avoid;">
+<td style="vertical-align: top; width: 67%;"> <div style='text-indent: -1em; font-family: "Times New Roman"; font-size: 8pt; margin-top: 0pt; margin-bottom: 0pt; margin-left: 1.5em; line-height: normal;'><div style='font-family: "Times New Roman"; font-size: 8pt; letter-spacing: 0px; top: 0px;;display:inline;'>Principal payments on borrowings</div></div> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2021To12_31_2021" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:RepaymentsOfDebt" scale="3" unitRef="Unit_USD">200,000</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;">) </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2020To12_31_2020" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:RepaymentsOfDebt" scale="3" unitRef="Unit_USD">400,000</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;">) </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2019To12_31_2019" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:RepaymentsOfDebt" scale="3" unitRef="Unit_USD">150,000</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;">) </td> </tr>
+<tr style="font-size: 1pt;">
+<td style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td> </tr>
+<tr style="font-family: Times New Roman; font-size: 8pt; page-break-inside: avoid; background-color: rgb(229, 229, 229);">
+<td style="vertical-align: top; width: 67%;"> <div style='text-indent: -1em; font-family: "Times New Roman"; font-size: 8pt; margin-top: 0pt; margin-bottom: 0pt; margin-left: 1.5em; line-height: normal;'><div style='font-family: "Times New Roman"; font-size: 8pt; letter-spacing: 0px; top: 0px;;display:inline;'>Proceeds from the exercise of common stock options</div></div> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2021To12_31_2021" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:ProceedsFromDebtNetOfIssuanceCosts" scale="3" unitRef="Unit_USD">507,455</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2020To12_31_2020" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:ProceedsFromDebtNetOfIssuanceCosts" scale="3" unitRef="Unit_USD">298,829</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2019To12_31_2019" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:ProceedsFromDebtNetOfIssuanceCosts" scale="3" unitRef="Unit_USD">16,897</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td> </tr>
+<tr style="font-size: 1pt;">
+<td style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td> </tr>
+<tr style="font-family: Times New Roman; font-size: 8pt; page-break-inside: avoid;">
+<td style="vertical-align: top; width: 67%;"> <div style='text-indent: -1em; font-family: "Times New Roman"; font-size: 8pt; margin-top: 0pt; margin-bottom: 0pt; margin-left: 1.5em; line-height: normal;'><div style='font-family: "Times New Roman"; font-size: 8pt; letter-spacing: 0px; top: 0px;;display:inline;'>Repurchase of common stock</div></div> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2021To12_31_2021" decimals="-3" format="ixt:zerodash" name="us-gaap:PaymentsForRepurchaseOfCommonStock" scale="3" unitRef="Unit_USD">—</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2020To12_31_2020" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:PaymentsForRepurchaseOfCommonStock" scale="3" unitRef="Unit_USD">3,777</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;">) </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2019To12_31_2019" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:PaymentsForRepurchaseOfCommonStock" scale="3" unitRef="Unit_USD">11,202</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;">) </td> </tr>
+<tr style="font-size: 1pt;">
+<td style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td> </tr>
+<tr style="font-family: Times New Roman; font-size: 8pt; page-break-inside: avoid; background-color: rgb(229, 229, 229);">
+<td style="vertical-align: top; width: 67%;"> <div style='text-indent: -1em; font-family: "Times New Roman"; font-size: 8pt; margin-top: 0pt; margin-bottom: 0pt; margin-left: 1.5em; line-height: normal;'><div style='font-family: "Times New Roman"; font-size: 8pt; letter-spacing: 0px; top: 0px;;display:inline;'>Proceeds from the sale of redeemable convertible preferred stock</div></div> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2021To12_31_2021" decimals="-3" format="ixt:zerodash" name="us-gaap:ProceedsFromStockOptionsExercised" scale="3" unitRef="Unit_USD">—</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2020To12_31_2020" decimals="-3" format="ixt:zerodash" name="us-gaap:ProceedsFromStockOptionsExercised" scale="3" unitRef="Unit_USD">—</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2019To12_31_2019" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:ProceedsFromStockOptionsExercised" scale="3" unitRef="Unit_USD">7,500</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td> </tr>
+<tr style="font-size: 1pt;">
+<td style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td> </tr>
+<tr style="font-family: Times New Roman; font-size: 8pt; page-break-inside: avoid;">
+<td style="vertical-align: top; width: 67%;"> <div style='text-indent: -1em; font-family: "Times New Roman"; font-size: 8pt; margin-top: 0pt; margin-bottom: 0pt; margin-left: 1.5em; line-height: normal;'><div style='font-family: "Times New Roman"; font-size: 8pt; letter-spacing: 0px; top: 0px;;display:inline;'>Redemption of redeemable convertible preferred stock</div></div> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2021To12_31_2021" decimals="-3" format="ixt:zerodash" name="us-gaap:PaymentsForRepurchaseOfRedeemableConvertiblePreferredStock" scale="3" unitRef="Unit_USD">—</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2020To12_31_2020" decimals="-3" format="ixt:zerodash" name="us-gaap:PaymentsForRepurchaseOfRedeemableConvertiblePreferredStock" scale="3" unitRef="Unit_USD">—</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2019To12_31_2019" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:PaymentsForRepurchaseOfRedeemableConvertiblePreferredStock" scale="3" unitRef="Unit_USD">168,000</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;">) </td> </tr>
+<tr style="font-size: 1pt;">
+<td style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td> </tr>
+<tr style="font-family: Times New Roman; font-size: 8pt; page-break-inside: avoid; background-color: rgb(229, 229, 229);">
+<td style="vertical-align: top; width: 67%;"> <div style='text-indent: -1em; font-family: "Times New Roman"; font-size: 8pt; margin-top: 0pt; margin-bottom: 0pt; margin-left: 1.5em; line-height: normal;'><div style='font-family: "Times New Roman"; font-size: 8pt; letter-spacing: 0px; top: 0px;;display:inline;'>Repurchase of convertible preferred stock</div></div> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2021To12_31_2021" decimals="-3" format="ixt:zerodash" name="us-gaap:PaymentsForRepurchaseOfConvertiblePreferredStock" scale="3" unitRef="Unit_USD">—</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2020To12_31_2020" decimals="-3" format="ixt:zerodash" name="us-gaap:PaymentsForRepurchaseOfConvertiblePreferredStock" scale="3" unitRef="Unit_USD">—</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2019To12_31_2019" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:PaymentsForRepurchaseOfConvertiblePreferredStock" scale="3" unitRef="Unit_USD">13,873</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;">) </td> </tr>
+<tr style="font-size: 1pt;">
+<td style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td> </tr>
+<tr style="font-family: Times New Roman; font-size: 8pt; page-break-inside: avoid;">
+<td style="vertical-align: top; width: 67%;"> <div style='text-indent: -1em; font-family: "Times New Roman"; font-size: 8pt; margin-top: 0pt; margin-bottom: 0pt; margin-left: 1.5em; line-height: normal;'><div style='font-family: "Times New Roman"; font-size: 8pt; letter-spacing: 0px; top: 0px;;display:inline;'>Other financing activities</div></div> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2021To12_31_2021" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:ProceedsFromPaymentsForOtherFinancingActivities" scale="3" sign="-" unitRef="Unit_USD">708</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;">) </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2020To12_31_2020" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:ProceedsFromPaymentsForOtherFinancingActivities" scale="3" sign="-" unitRef="Unit_USD">497</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;">) </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2019To12_31_2019" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:ProceedsFromPaymentsForOtherFinancingActivities" scale="3" sign="-" unitRef="Unit_USD">1,202</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;">) </td> </tr>
+<tr style="font-size: 1px; background-color: rgb(229, 229, 229);">
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px; width: 67%;'> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style="vertical-align: bottom;"> <div style="margin-top: 0pt; margin-bottom: 0pt; border-top: 1px solid rgb(0, 0, 0); line-height: normal;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"> </div></div> </td>
+<td style="vertical-align: bottom;"> <div style="margin-top: 0pt; margin-bottom: 0pt; border-top: 1px solid rgb(0, 0, 0); line-height: normal;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"> </div></div> </td>
+<td> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom;"> <div style="margin-top: 0pt; margin-bottom: 0pt; border-top: 1px solid rgb(0, 0, 0); line-height: normal;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"> </div></div> </td>
+<td style="vertical-align: bottom;"> <div style="margin-top: 0pt; margin-bottom: 0pt; border-top: 1px solid rgb(0, 0, 0); line-height: normal;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"> </div></div> </td>
+<td> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom;"> <div style="margin-top: 0pt; margin-bottom: 0pt; border-top: 1px solid rgb(0, 0, 0); line-height: normal;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"> </div></div> </td>
+<td style="vertical-align: bottom;"> <div style="margin-top: 0pt; margin-bottom: 0pt; border-top: 1px solid rgb(0, 0, 0); line-height: normal;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"> </div></div> </td>
+<td style="vertical-align: bottom;"> <div style="margin-top: 0pt; margin-bottom: 0pt; border-top: 1px solid rgb(0, 0, 0); line-height: normal;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"> </div></div> </td> </tr>
+<tr style="font-family: Times New Roman; font-size: 8pt; page-break-inside: avoid; background-color: rgb(229, 229, 229);">
+<td style="vertical-align: top; width: 67%;"> <div style='text-indent: -1em; font-family: "Times New Roman"; font-size: 8pt; margin-top: 0pt; margin-bottom: 0pt; margin-left: 1.5em; line-height: normal;'><div style='font-family: "Times New Roman"; font-size: 8pt; letter-spacing: 0px; top: 0px;;display:inline;'>Net cash provided by financing activities</div></div> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2021To12_31_2021" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:NetCashProvidedByUsedInFinancingActivities" scale="3" unitRef="Unit_USD">306,747</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2020To12_31_2020" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:NetCashProvidedByUsedInFinancingActivities" scale="3" unitRef="Unit_USD">1,036,453</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2019To12_31_2019" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:NetCashProvidedByUsedInFinancingActivities" scale="3" unitRef="Unit_USD">324,533</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td> </tr>
+<tr style="font-size: 1pt;">
+<td style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td> </tr>
+<tr style="font-family: Times New Roman; font-size: 8pt; page-break-inside: avoid;">
+<td style="vertical-align: top; width: 67%;"> <div style='text-indent: -1em; font-family: "Times New Roman"; font-size: 8pt; margin-top: 0pt; margin-bottom: 0pt; margin-left: 1.5em; line-height: normal;'><div style='font-family: "Times New Roman"; font-size: 8pt; letter-spacing: 0px; top: 0px;;display:inline;'>Effect of foreign exchange on cash, cash equivalents, and restricted cash</div></div> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2021To12_31_2021" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents" scale="3" sign="-" unitRef="Unit_USD">3,918</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;">) </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2020To12_31_2020" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents" scale="3" unitRef="Unit_USD">1,259</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">(<ix:nonFraction contextRef="P01_01_2019To12_31_2019" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents" scale="3" sign="-" unitRef="Unit_USD">2,227</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;">) </td> </tr>
+<tr style="font-size: 1px; background-color: rgb(229, 229, 229);">
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px; width: 67%;'> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style="vertical-align: bottom;"> <div style="margin-top: 0pt; margin-bottom: 0pt; border-top: 1px solid rgb(0, 0, 0); line-height: normal;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"> </div></div> </td>
+<td style="vertical-align: bottom;"> <div style="margin-top: 0pt; margin-bottom: 0pt; border-top: 1px solid rgb(0, 0, 0); line-height: normal;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"> </div></div> </td>
+<td> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom;"> <div style="margin-top: 0pt; margin-bottom: 0pt; border-top: 1px solid rgb(0, 0, 0); line-height: normal;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"> </div></div> </td>
+<td style="vertical-align: bottom;"> <div style="margin-top: 0pt; margin-bottom: 0pt; border-top: 1px solid rgb(0, 0, 0); line-height: normal;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"> </div></div> </td>
+<td> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom;"> <div style="margin-top: 0pt; margin-bottom: 0pt; border-top: 1px solid rgb(0, 0, 0); line-height: normal;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"> </div></div> </td>
+<td style="vertical-align: bottom;"> <div style="margin-top: 0pt; margin-bottom: 0pt; border-top: 1px solid rgb(0, 0, 0); line-height: normal;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"> </div></div> </td>
+<td style="vertical-align: bottom;"> <div style="margin-top: 0pt; margin-bottom: 0pt; border-top: 1px solid rgb(0, 0, 0); line-height: normal;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"> </div></div> </td> </tr>
+<tr style="font-family: Times New Roman; font-size: 8pt; page-break-inside: avoid; background-color: rgb(229, 229, 229);">
+<td style="vertical-align: top; width: 67%;"> <div style='text-indent: -1em; font-family: "Times New Roman"; font-size: 8pt; margin-top: 0pt; margin-bottom: 0pt; margin-left: 1.5em; line-height: normal;'><div style='font-family: "Times New Roman"; font-size: 8pt; letter-spacing: 0px; top: 0px;;display:inline;'>Net increase in cash, cash equivalents, and restricted cash</div></div> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2021To12_31_2021" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect" scale="3" unitRef="Unit_USD">238,768</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2020To12_31_2020" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect" scale="3" unitRef="Unit_USD">726,184</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="P01_01_2019To12_31_2019" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect" scale="3" unitRef="Unit_USD">135,127</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td> </tr>
+<tr style="font-size: 1pt;">
+<td style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td>
+<td colspan="4" style='height: 1.5pt; font-family: "Times New Roman"; font-size: 0px;'> </td> </tr>
+<tr style="font-family: Times New Roman; font-size: 8pt; page-break-inside: avoid;">
+<td style="vertical-align: top; width: 67%;"> <div style='text-indent: -1em; font-family: "Times New Roman"; font-size: 8pt; margin-top: 0pt; margin-bottom: 0pt; margin-left: 1.5em; line-height: normal;'><div style='font-family: "Times New Roman"; font-size: 8pt; letter-spacing: 0px; top: 0px;;display:inline;'>Cash, cash equivalents, and restricted cash - beginning of period</div></div> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="PAsOn12_31_2020" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents" scale="3" unitRef="Unit_USD">2,128,146</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="PAsOn12_31_2019" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents" scale="3" unitRef="Unit_USD">1,401,962</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;"><ix:nonFraction contextRef="PAsOn12_31_2018" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents" scale="3" unitRef="Unit_USD">1,266,835</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td> </tr>
+<tr style="font-size: 1px; background-color: rgb(229, 229, 229);">
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px; width: 67%;'> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style="vertical-align: bottom;"> <div style="margin-top: 0pt; margin-bottom: 0pt; border-top: 1px solid rgb(0, 0, 0); line-height: normal;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"> </div></div> </td>
+<td style="vertical-align: bottom;"> <div style="margin-top: 0pt; margin-bottom: 0pt; border-top: 1px solid rgb(0, 0, 0); line-height: normal;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"> </div></div> </td>
+<td> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom;"> <div style="margin-top: 0pt; margin-bottom: 0pt; border-top: 1px solid rgb(0, 0, 0); line-height: normal;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"> </div></div> </td>
+<td style="vertical-align: bottom;"> <div style="margin-top: 0pt; margin-bottom: 0pt; border-top: 1px solid rgb(0, 0, 0); line-height: normal;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"> </div></div> </td>
+<td> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom;"> <div style="margin-top: 0pt; margin-bottom: 0pt; border-top: 1px solid rgb(0, 0, 0); line-height: normal;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"> </div></div> </td>
+<td style="vertical-align: bottom;"> <div style="margin-top: 0pt; margin-bottom: 0pt; border-top: 1px solid rgb(0, 0, 0); line-height: normal;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"> </div></div> </td>
+<td style="vertical-align: bottom;"> <div style="margin-top: 0pt; margin-bottom: 0pt; border-top: 1px solid rgb(0, 0, 0); line-height: normal;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"> </div></div> </td> </tr>
+<tr style="font-family: Times New Roman; font-size: 8pt; page-break-inside: avoid; background-color: rgb(229, 229, 229);">
+<td style="vertical-align: top; width: 67%;"> <div style='text-indent: -1em; font-family: "Times New Roman"; font-size: 8pt; margin-top: 0pt; margin-bottom: 0pt; margin-left: 1.5em; line-height: normal;'><div style='font-family: "Times New Roman"; font-size: 8pt; letter-spacing: 0px; top: 0px;;display:inline;'>Cash, cash equivalents, and restricted cash - end of period</div></div> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> $</td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">    <ix:nonFraction contextRef="PAsOn12_31_2021" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents" scale="3" unitRef="Unit_USD">2,366,914</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> $</td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">    <ix:nonFraction contextRef="PAsOn12_31_2020" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents" scale="3" unitRef="Unit_USD">2,128,146</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom; white-space: nowrap;"> $</td>
+<td style="vertical-align: bottom; white-space: nowrap;;text-align:right;">    <ix:nonFraction contextRef="PAsOn12_31_2019" decimals="-3" format="ixt:numdotdecimal" name="us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents" scale="3" unitRef="Unit_USD">1,401,962</ix:nonFraction></td>
+<td style="vertical-align: bottom; white-space: nowrap;"> </td> </tr>
+<tr style="font-size: 1px;">
+<td style='vertical-align: bottom; font-family: "Times New Roman"; font-size: 0px; width: 67%;'> </td>
+<td style="vertical-align: bottom; width: 1%;">  </td>
+<td style="vertical-align: bottom;"> <div style="margin-top: 0pt; margin-bottom: 0pt; border-top: 3px double rgb(0, 0, 0); line-height: normal;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"> </div></div> </td>
+<td style="vertical-align: bottom;"> <div style="margin-top: 0pt; margin-bottom: 0pt; border-top: 3px double rgb(0, 0, 0); line-height: normal;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"> </div></div> </td>
+<td> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom;"> <div style="margin-top: 0pt; margin-bottom: 0pt; border-top: 3px double rgb(0, 0, 0); line-height: normal;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"> </div></div> </td>
+<td style="vertical-align: bottom;"> <div style="margin-top: 0pt; margin-bottom: 0pt; border-top: 3px double rgb(0, 0, 0); line-height: normal;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"> </div></div> </td>
+<td> </td>
+<td style="vertical-align: bottom; width: 1%;"> </td>
+<td style="vertical-align: bottom;"> <div style="margin-top: 0pt; margin-bottom: 0pt; border-top: 3px double rgb(0, 0, 0); line-height: normal;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"> </div></div> </td>
+<td style="vertical-align: bottom;"> <div style="margin-top: 0pt; margin-bottom: 0pt; border-top: 3px double rgb(0, 0, 0); line-height: normal;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"> </div></div> </td>
+<td style="vertical-align: bottom;"> <div style="margin-top: 0pt; margin-bottom: 0pt; border-top: 3px double rgb(0, 0, 0); line-height: normal;"><div style="letter-spacing: 0px; top: 0px;;display:inline;"> </div></div> </td> </tr> </table>
